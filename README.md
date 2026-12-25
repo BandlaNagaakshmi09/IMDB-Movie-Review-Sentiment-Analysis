@@ -172,10 +172,4 @@ Expected Sentiment: Negative
 
 This project demonstrates how Natural Language Processing and Deep Learning can be used to understand textual data and perform sentiment classification.
 
-The trained GloVe + ANN model is integrated with a Streamlit application to provide an interactive movie review sentiment prediction system.
-
-## Author
-
-**Harsha**
-
-Project: IMDB Movie Review Sentiment Analysis using NLP and Deep Learning
+The trained GloVe + ANN model is integrated with a Streamlit application to provide an interactive movie review sentiment predic
